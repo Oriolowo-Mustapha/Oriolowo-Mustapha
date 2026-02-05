@@ -110,6 +110,18 @@ const mustapha = {
 
 <div align="center">
   
+  [![wakatime](https://wakatime.com/badge/user/ae96241c-4b65-4219-9505-2a45dbfbd656.svg)](https://wakatime.com/@ae96241c-4b65-4219-9505-2a45dbfbd656)
+  
+</div>
+
+<div align="center">
+  
+  [![wakatime](https://wakatime.com/badge/user/ae96241c-4b65-4219-9505-2a45dbfbd656/project/d20f8bc6-09bd-44ee-9c1c-b880820b8d33.svg)](https://wakatime.com/badge/user/ae96241c-4b65-4219-9505-2a45dbfbd656/project/d20f8bc6-09bd-44ee-9c1c-b880820b8d33)
+  
+</div>
+
+<div align="center">
+  
   <!--START_SECTION:waka-->
   <!--END_SECTION:waka-->
   
