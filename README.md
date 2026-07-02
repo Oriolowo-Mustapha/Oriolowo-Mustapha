@@ -150,7 +150,7 @@ const mustapha = {
 <!-- You can add your featured projects here -->
 <div align="center">
   
-  [![Portfolio](https://img.shields.io/badge/View_My_Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://oriolowomustapha.netlify.app/)
+  [![Portfolio](https://img.shields.io/badge/View_My_Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://oriolowomustapha.me)
   
 </div>
 
